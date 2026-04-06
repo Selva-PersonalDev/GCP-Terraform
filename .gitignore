@@ -1,0 +1,13 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+
+# Sensitive
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
